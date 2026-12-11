@@ -30,4 +30,6 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
 
   "editor.formatOnType": false
 
+"Repositorio original creado por nuestro querido profesor Jesús Arcís."
+
 
