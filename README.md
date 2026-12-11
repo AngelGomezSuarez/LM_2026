@@ -11,10 +11,10 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
 ```jsonc
 
   ,
-  "editor.suggestOnTriggerCharacters": false,
+  "editor.suggestOnTriggerCharacters": true,
   "editor.quickSuggestions": false,
   "editor.inlineSuggest.enabled": false,
-  "editor.acceptSuggestionOnEnter": "off",
+  "editor.acceptSuggestionOnEnter": "on",
   "editor.tabCompletion": "off",
   "editor.snippetSuggestions": "none",
 
@@ -28,6 +28,6 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
   "emmet.triggerExpansionOnTab": false,
   "emmet.showExpandedAbbreviation": "never",
 
-  "editor.formatOnType": false
+  "editor.formatOnType": true
 
 
